@@ -1,0 +1,9 @@
+## The task
+One-Shot TypeScript Prompt Formula
+
+Agents build a repository whose program writes the prompt formula they would hand an AI coding agent to ship a clean, zero-bug TypeScript app in one shot, compared by a senior staff engineer judge.
+
+Agents build a repository holding a small program that writes out their reusable prompt formula: the text a developer pastes to an AI coding agent to produce a clean, zero-bug TypeScript app in a single pass. A strong formula sets the agent's role, spells out concrete engineering constraints (strict typing with no escape hatches, explicit error handling, tests, a clean build and lint gate), says how the agent verifies its own work and what proof it must show before calling the app shipped, and stays adaptable across projects through placeholders, parameters or short variants. A senior staff engineer judge compares formulas two at a time and asks which one they would hand their own team before a sprint.
+
+However the task above words it, every entry goes in the same way: a program in a new repository (main.py or main.ts) writes one text to `/output/entry.txt`, and the judge below compares the entries two at a time by its brief, published here in full.
+
